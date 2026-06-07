@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=CadastroBichos
+comment0.text=\r\n\ Escreva\ uma\ descri\u00E7\u00E3o\ da\ classe\ CadastraBicho2\ aqui.\r\n\ \r\n\ @author\ (seu\ nome)\ \r\n\ @version\ (um\ n\u00FAmero\ da\ vers\u00E3o\ ou\ uma\ data)\r\n
+comment1.params=vetor
+comment1.target=void\ mostraTodos(Bicho[])
+comment1.text=\r\n\ Como\ o\ \ m\u00E9todo\ main\ \u00E9\ static,\ ele\ roda\ de\ forma\ independente,\ direto\ e\ somente\ na\ classe\ Principal.\r\n\ Se\ tentar\ chamar\ o\ m\u00E9todo\ mostraTodos(vetor)\ dentro\ do\ main,\ o\ Java\ exige\ que\ o\ mostraTodos\r\n\ tamb\u00E9m\ seja\ static.\r\n\ \r\n\ a\ palavra\ void\ significa\ "vazio"\ ou\ "nada"\ em\ Java.\ Ela\ avisa\ ao\ compilador\ que\ o\ \r\n\ m\u00E9todo\ vai\ realizar\ uma\ tarefa,\ mas\ n\u00E3o\ vai\ devolver\ nenhum\ dado\ de\ volta\ para\ quem\ o\ chamou.\r\n\ S\u00F3\ vai\ receber\ o\ vetor,\ percorrer\ as\ posi\u00E7\u00F5es\ e\ cuspir\ o\ texto\ pra\ tela,\ n\u00E3o\ vai\ calcular\ nada\r\n
+comment2.params=vetor
+comment2.target=int\ contaBichos(Bicho[])
+comment3.params=vetor\ nome
+comment3.target=boolean\ procuraNome(Bicho[],\ java.lang.String)
+comment4.params=vetor\ nomeAntigo\ nomeNovo
+comment4.target=void\ novoNome(Bicho[],\ java.lang.String,\ java.lang.String)
+comment5.params=vetor\ novoObjeto
+comment5.target=boolean\ adicionaBicho(Bicho[],\ Bicho)
+comment6.params=vetor\ nomeRemover
+comment6.target=void\ removeNome(Bicho[],\ java.lang.String)
+comment7.params=vetor
+comment7.target=void\ mostraVazias(Bicho[])
+numComments=8
